@@ -9,3 +9,6 @@ We welcome and encourage contributions to the project. The following guide will 
 ### Code Consistency
 
 We use [ESLint](https://eslint.org/) and [Prettier](https://prettier.io/) to keep our code's style consistent. Code must be correctly formatted before it can be merged into main.
+
+### Commits
+Commits must be in the format of [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/). This keeps the commit history clean, and supports automatic versioning.
