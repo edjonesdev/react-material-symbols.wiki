@@ -8,4 +8,4 @@ We welcome and encourage contributions to the project. The following guide will 
 
 ### Code Consistency
 
-We use [ESLint](https://eslint.org/) and [Prettier](https://prettier.io/) to keep our code's style consistent.
+We use [ESLint](https://eslint.org/) and [Prettier](https://prettier.io/) to keep our code's style consistent. Code must be correctly formatted before it can be merged into main.
